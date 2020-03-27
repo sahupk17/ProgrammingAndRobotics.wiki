@@ -24,7 +24,9 @@ For % operator formatting, you show where the inserted values should go using a 
 Example :
 ***
 myscore = 100
+
 message = " I scored %s points"
+
 print(message % myscore)
 ***
 
