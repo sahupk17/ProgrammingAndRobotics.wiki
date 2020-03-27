@@ -1,0 +1,1 @@
+**List** is a collection that is ordered and changeable. List allows duplicate members.
